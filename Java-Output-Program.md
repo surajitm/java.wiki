@@ -8,6 +8,9 @@
 			x++;
 		}
 	}
+O/P: Compile Time Error
+Cause: While loop accepts only Boolean value ,here it is an integer.
+
 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
  Q2)  class Test {
        protected int x, y;
