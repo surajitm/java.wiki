@@ -1,0 +1,15 @@
+## Let's think we have two set A={1,3,5,6,2,8} and B={5,7,10,11,12,6}.
+
+## Union(A,B)={1,2,3,5,6,7,8,10,11,12}
+
+```
+Let's see how we can do it in java:
+public List<Object> union(List<Object> list1,List<Object> list2){
+     //There could be duplicate
+     //Remove duplicate in the result so we will use set
+     HashSet<Object> set=new HashSet<>(list1);
+     //Union Operation
+     set.addAll(list2);
+}
+
+```
