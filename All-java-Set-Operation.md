@@ -26,3 +26,15 @@ public List<Object> intersection(List<Object> list1,List<Object> list2){
    return list1; 
 }
 ```
+
+## Difference(A,B)={1,3,2,8}
+
+```
+Let's do it in java:
+public List<Object> diff(List<object> list1,List<Object> list2){
+    //Remove all element which are present in the list2 for list1.
+     list1.removeAll(list2);
+    return list1;
+}
+```
+
